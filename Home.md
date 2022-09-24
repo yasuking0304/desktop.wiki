@@ -1,4 +1,4 @@
 [GitHub Desktopのビルド環境について](https://github.com/yasuking0304/desktop/wiki/%E3%81%93%E3%81%AE%E7%92%B0%E5%A2%83%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E7%92%B0%E5%A2%83%E4%BD%9C%E6%88%90%E3%81%BE%E3%81%A7)
 
-[未翻訳のファイルを翻訳プラットフォームに対応するための手順]
-(https://github.com/yasuking0304/desktop/wiki/%E7%BF%BB%E8%A8%B3%E3%81%97%E3%81%9F%E3%81%84%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BF%AE%E6%AD%A3)
+
+[未翻訳のファイルを翻訳プラットフォームに対応するための手順](https://github.com/yasuking0304/desktop/wiki/%E7%BF%BB%E8%A8%B3%E3%81%97%E3%81%9F%E3%81%84%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BF%AE%E6%AD%A3)
