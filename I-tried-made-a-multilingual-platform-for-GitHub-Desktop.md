@@ -6,7 +6,7 @@ I tried made a multilingual platform
 ### Cons
 - In the current structure, there is no choice but to embed the language and build it without extracting the language file as a separate file.
 - There are more than 150 modified files this time, and there is too much modification risk to respond at once.
-LocalStorage cannot be used because the source is shared between cli and render
+- LocalStorage cannot be used because the source is shared between cli and render
 
 ### Check OS
 - Windows 10
