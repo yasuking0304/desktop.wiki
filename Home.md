@@ -1,11 +1,14 @@
-マルチランゲージプラットホーム版の最新は3.2.1です。
+マルチランゲージプラットホーム版の最新は3.2.1です。<br>
 ソースの提供のみです。
-Windows/Mac版(Windows10とMacOS Montereyで確認済み)
+
+Windows/Mac版(Windows10とMacOS Montereyで確認済み)<br>
 https://github.com/yasuking0304/desktop/tree/main
 
 
-Linux版(Garuda Linux KDE/Plasma 最新版で確認済み)
+Linux版(Garuda Linux KDE/Plasma 最新版で確認済み)<br>
 https://github.com/yasuking0304/desktop/tree/linux-main
+
+以下ドキュメント
 
 [I tried made a multilingual platform for GitHub Desktop](https://github.com/yasuking0304/desktop/wiki/I-tried-made-a-multilingual-platform-for-github-desktop)
 
