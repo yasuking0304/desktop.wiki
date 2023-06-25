@@ -25,7 +25,7 @@ VS Codeの拡張機能のおすすめは以下の通り
 ### Yarnをインストールする
 npmからのインストールが簡単だと思う
 ```
-sudo yarn install -g
+sudo npm yarn install -g
 ```
 なお、Macで
 ```
