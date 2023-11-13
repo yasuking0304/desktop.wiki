@@ -1,4 +1,8 @@
-マルチランゲージプラットホーム版の最新はWin/Mac版は3.3.1、Linux版は3.3.1です。(2023/9/10現在)<br>
+This site is only available in Japanese.
+
+***
+
+マルチランゲージプラットホーム版の最新はWin/Mac版は3.3.4、Linux版は3.3.4です。(2023/11/10現在)<br>
 ソースの提供のみです。
 
 Windows/Mac版(Windows10とMacOS Montereyで確認済み)<br>
