@@ -1,3 +1,7 @@
+This site is only available in Japanese.
+
+***
+
 ### node.jsをインストールしておく
 ※注意
 2023.08現在、node.js(最新版)はバージョン20だが、GiHub Desktop 開発環境はバージョン19以上は対象外である。
