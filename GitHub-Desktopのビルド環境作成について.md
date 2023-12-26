@@ -81,7 +81,7 @@ NPMスクリプトから、``start:prod``を実行する(Macの場合、成果�
 
 ![WS000012](https://user-images.githubusercontent.com/111163564/191872660-341db72d-82e3-470b-86a3-216224836475.JPG)
 
-なお、ここでビルドしたアプリは、「GitHub Desktop」ではなく「The GitHub Desktop Development App」として認識される。
+なお、ここでビルドしたアプリは、GitHubには「GitHub Desktop」ではなく「The GitHub Desktop Development App」として認識される。
 
 具体的には自分のGitHubページの
 Settings → 左ペインの「Integrations」下にある Applications → 「Authorized OAuth Apps」タブで確認できる。
