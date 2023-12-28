@@ -89,14 +89,20 @@ Settings → 左ペインの「Integrations」下にある Applications → 「A
 ### 既知の問題
 
 【現象】
+
 独自ビルドしたアプリでサインインできない問題
 
 【手順】
+
 設定画面からサインインしてブラウザが開いた後、うんともすんとも言わなくなる。
 Windows/MacのProdビルドで発生する。Linux版やDevビルドでは発生しない。
 
 【備考】
+
 具体的にはここで止まっている
+
+app\src\lib\stores\sign-in-store.ts
+
 ```TypeScript
   public async authenticateWithBrowser(): Promise<void> {
     const currentState = this.state
@@ -117,4 +123,5 @@ Windows/MacのProdビルドで発生する。Linux版やDevビルドでは発生
       log.info('[SignInStore] account resolved')
 ```
 【原因】
+
 裏で動くはずのgit fetch APIが動作していないためAccountを取得できずPromiseを解除出来ていない。対策コードは検討中
