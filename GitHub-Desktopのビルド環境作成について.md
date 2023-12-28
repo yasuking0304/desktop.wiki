@@ -2,7 +2,7 @@ This site is only available in Japanese.
 
 ***
 
-### node.jsをインストールしておく
+### node.jsのインストール
 ※注意
 2023.12現在、node.js(最新版)はバージョン20で、GiHub Desktop 開発環境は3.3.7 beta 2からバージョン20(LTS)が対象になり、反面バージョン18未満は非対象になった。
 
@@ -85,3 +85,36 @@ NPMスクリプトから、``start:prod``を実行する(Macの場合、成果�
 
 具体的には自分のGitHubページの
 Settings → 左ペインの「Integrations」下にある Applications → 「Authorized OAuth Apps」タブで確認できる。
+
+### 既知の問題
+
+【現象】
+独自ビルドしたアプリでサインインできない問題
+
+【手順】
+設定画面からサインインしてブラウザが開いた後、うんともすんとも言わなくなる。
+Windows/MacのProd版で発生する。Linux版やDevビルドでは発生しない。
+
+【備考】
+具体的にはここで止まっている
+```TypeScript
+  public async authenticateWithBrowser(): Promise<void> {
+    const currentState = this.state
+
+    if (!currentState || currentState.kind !== SignInStep.Authentication) {
+      const stepText = currentState ? currentState.kind : 'null'
+      return fatalError(
+        `Sign in step '${stepText}' not compatible with browser authentication`
+      )
+    }
+
+    this.setState({ ...currentState, loading: true })
+
+    let account: Account
+    try {
+      log.info('[SignInStore] initializing OAuth flow')
+      account = await askUserToOAuth(currentState.endpoint) /// ← ここで止まる
+      log.info('[SignInStore] account resolved')
+```
+【原因】
+裏で動くはずのgit fetch APIが動作していないため。対策コードは検討中
