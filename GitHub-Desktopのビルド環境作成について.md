@@ -117,4 +117,4 @@ Windows/MacのProdビルドで発生する。Linux版やDevビルドでは発生
       log.info('[SignInStore] account resolved')
 ```
 【原因】
-裏で動くはずのgit fetch APIが動作していないため。対策コードは検討中
+裏で動くはずのgit fetch APIが動作していないためAccountを取得できずPromiseを解除出来ていない。対策コードは検討中
