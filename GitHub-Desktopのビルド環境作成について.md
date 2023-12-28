@@ -93,7 +93,7 @@ Settings → 左ペインの「Integrations」下にある Applications → 「A
 
 【手順】
 設定画面からサインインしてブラウザが開いた後、うんともすんとも言わなくなる。
-Windows/MacのProd版で発生する。Linux版やDevビルドでは発生しない。
+Windows/MacのProdビルドで発生する。Linux版やDevビルドでは発生しない。
 
 【備考】
 具体的にはここで止まっている
