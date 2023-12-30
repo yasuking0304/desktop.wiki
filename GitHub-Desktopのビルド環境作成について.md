@@ -124,4 +124,4 @@ app\src\lib\stores\sign-in-store.ts
 ```
 【原因】
 
-裏で動くはずのgit fetch APIが動作していないためAccountを取得できずPromiseを解除出来ていない。対策コードは検討中
+裏で動くはずの子プロセス(とそれから呼ばれるgit fetch API)が動作していないためAccountを取得できずPromiseを解除出来ていない。対策コードは検討中
