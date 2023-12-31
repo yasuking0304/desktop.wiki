@@ -87,9 +87,9 @@ NPMスクリプトから、``start:prod``を実行する(Macの場合、成果�
 
 独自ビルドしたアプリでサインインできない問題
 
-【手順】
+ベータ版でビルドしたアプリは、GitHubには「GitHub Desktop」ではなく「The GitHub Desktop Development App」として認識される。
 
-なお、ベータ版でビルドしたアプリは、GitHubには「GitHub Desktop」ではなく「The GitHub Desktop Development App」として認識される。
+【手順】
 
 具体的には自分のGitHubページの
 Settings → 左ペインの「Integrations」下にある Applications → 「Authorized OAuth Apps」タブで確認できる。
