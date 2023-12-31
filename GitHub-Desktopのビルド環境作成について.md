@@ -81,11 +81,6 @@ NPMスクリプトから、``start:prod``を実行する(Macの場合、成果�
 
 ![WS000012](https://user-images.githubusercontent.com/111163564/191872660-341db72d-82e3-470b-86a3-216224836475.JPG)
 
-なお、ここでビルドしたアプリは、GitHubには「GitHub Desktop」ではなく「The GitHub Desktop Development App」として認識される。
-
-具体的には自分のGitHubページの
-Settings → 左ペインの「Integrations」下にある Applications → 「Authorized OAuth Apps」タブで確認できる。
-
 ### 既知の問題
 
 【現象】
@@ -94,11 +89,17 @@ Settings → 左ペインの「Integrations」下にある Applications → 「A
 
 【手順】
 
+なお、ベータ版でビルドしたアプリは、GitHubには「GitHub Desktop」ではなく「The GitHub Desktop Development App」として認識される。
+
+具体的には自分のGitHubページの
+Settings → 左ペインの「Integrations」下にある Applications → 「Authorized OAuth Apps」タブで確認できる。
+
+【現象】
+
 設定画面→ダイアログからサインインしてブラウザが開いた後、応答がない。
 
 ダイアログ上のキャンセルボタンは機能しないがダイアログ右上の×ボタンは効く。
 
-Windows/MacのProdビルドで発生する。Linux版やDevビルドでは発生しない。
 
 【備考】
 
@@ -127,4 +128,7 @@ app\src\lib\stores\sign-in-store.ts
 ```
 【原因】
 
-裏で動くはずの子プロセス(とそれから呼ばれるgit fetch API)が動作していないためAccountを取得できずPromiseを解除出来ていない。対策コードは検討中
+build:prodでビルドしても、 app -> package.json -> vesion に``test``の文字が含まれていたり、未知のバージョンの場合、GitHubサーバーにはDevelopmentで認識される。
+![cap_2023_12_31](https://github.com/desktop/desktop/assets/111163564/5ad9a64f-e643-4114-965c-828c8f67948a)
+
+この場合、headerの ``x-github-desktop-auth`` ではなく ``x-github-desktop-dev-auth`` で応答しないといけない。
