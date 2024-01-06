@@ -15,7 +15,7 @@ https://drive.google.com/file/d/14CWimH5sKtTuIpITcBKoDc4WA_EScr2y/view?usp=drive
 Linux版は準備中です。<br>
 AppImage版とdeb版を検討しています。
 
-※MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行しない場合、メニューが日本語化されません。
+※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行しない場合、メニューが日本語化されません。
 
 ***
 
