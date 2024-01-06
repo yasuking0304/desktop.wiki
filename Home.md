@@ -12,7 +12,10 @@ https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive
 Mac版(MacOS Intel版)<br>
 https://drive.google.com/file/d/14CWimH5sKtTuIpITcBKoDc4WA_EScr2y/view?usp=drive_link
 
-MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行しない場合、メニューが日本語化されません。
+Linux版は準備中です。<br>
+AppImage版とdeb版を検討しています。
+
+※MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行しない場合、メニューが日本語化されません。
 
 ***
 
