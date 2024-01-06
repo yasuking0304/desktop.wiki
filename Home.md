@@ -4,7 +4,7 @@ This site is only available in Japanese.
 
 ここではコミュニティーバージョン（マルチランゲージプラットホーム版の）配布を行っています。
 
-マルチランゲージプラットホーム版のバイナリーリリースはWin/Mac版は3.3.7beta-2です。(2024/01/06現在)<br>
+マルチランゲージプラットホーム版のバイナリーリリースは3.3.7beta-2です。(2024/01/06現在)<br>
 
 Windows版(Windows AMD64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
