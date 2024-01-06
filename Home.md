@@ -2,6 +2,13 @@ This site is only available in Japanese.
 
 ***
 
+マルチランゲージプラットホーム版のバイナリーリリースはWin/Mac版は3.3.7beta-2です。(2024/01/06現在)<br>
+Windows版(Windows AMD64版)<br>
+https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
+
+Mac版(MacOS Intel版)<br>
+https://drive.google.com/file/d/14CWimH5sKtTuIpITcBKoDc4WA_EScr2y/view?usp=drive_link
+
 マルチランゲージプラットホーム版の最新はWin/Mac版は3.3.4、Linux版は3.3.4です。(2023/11/10現在)<br>
 ソースの提供のみです。
 
