@@ -87,18 +87,14 @@ NPMスクリプトから、``start:prod``を実行する(Macの場合、成果�
 
 独自ビルドしたアプリでサインインできない問題
 
-ベータ版でビルドしたアプリは、GitHubには「GitHub Desktop」ではなく「The GitHub Desktop Development App」として認識される。
+設定画面→ダイアログからサインインしてブラウザが開いた後、応答がない。
+
+ダイアログ上のキャンセルボタンは機能しないがダイアログ右上の×ボタンは効く。
 
 【手順】
 
 具体的には自分のGitHubページの
 Settings → 左ペインの「Integrations」下にある Applications → 「Authorized OAuth Apps」タブで確認できる。
-
-【現象】
-
-設定画面→ダイアログからサインインしてブラウザが開いた後、応答がない。
-
-ダイアログ上のキャンセルボタンは機能しないがダイアログ右上の×ボタンは効く。
 
 
 【備考】
@@ -127,6 +123,7 @@ app\src\lib\stores\sign-in-store.ts
       log.info('[SignInStore] account resolved')
 ```
 【原因】
+ベータ版でビルドしたアプリは、GitHubには「GitHub Desktop」ではなく「The GitHub Desktop Development App」として認識される。
 
 build:prodでビルドしても、 app -> package.json -> vesion に``test``の文字が含まれていたり、未知のバージョンの場合、GitHubサーバーにはDevelopmentで認識される。
 ![cap_2023_12_31](https://github.com/desktop/desktop/assets/111163564/5ad9a64f-e643-4114-965c-828c8f67948a)
