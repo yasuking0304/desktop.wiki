@@ -87,7 +87,11 @@ NPMスクリプトから、``start:prod``を実行する(Macの場合、成果�
 
 Mac でビルドすると、メニューが英語のまま
 
-【手順】
+【備考】
+
+理由はこちら
+
+https://github.com/yasuking0304/SetEnv-Lang-MacOS
 
 
 **【現象2】**
