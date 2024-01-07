@@ -122,6 +122,7 @@ app\src\lib\stores\sign-in-store.ts
       log.info('[SignInStore] account resolved')
 ```
 【原因】
+
 ベータ版でビルドしたアプリは、GitHubには「GitHub Desktop」ではなく「The GitHub Desktop Development App」として認識される。
 
 具体的には自分のGitHubページの
