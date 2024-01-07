@@ -12,7 +12,7 @@ https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive
 Mac版(MacOS Intel版)<br>
 https://drive.google.com/file/d/14CWimH5sKtTuIpITcBKoDc4WA_EScr2y/view?usp=drive_link
 
-Linux　Intel版は準備中です。<br>
+Linux Intel版は準備中です。<br>
 AppImage版とdeb版を検討しています。
 
 Windows ARM版、MacOS M1/M2版、Linux ARM版は配布予定はありません<br>
