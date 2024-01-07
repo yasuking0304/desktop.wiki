@@ -157,3 +157,14 @@ build:prodでビルドしても、 app -> package.json -> vesion に``test``の�
 このためコミュニティビルドでは、意図して ``x-github-desktop-dev-auth`` に改変している。
 
 具体的には app -> src -> main-process -> main.ts の　105行目を変更している。
+
+**【現象3】**
+
+Linux上でコミュニティビルド版を使用したのち、Debianのストア版(バージョン3.2.7)を使用すると設定が吹っ飛ぶ
+
+【備考】
+
+理由は、Version 3.3.4からReactとElectronのバージョンが上がり、LocalStorageの互換性が過去互換しか維持されておらず、新しい設定を古いバージョンでは読み込めずリセットされる。
+
+対応策はない。
+
