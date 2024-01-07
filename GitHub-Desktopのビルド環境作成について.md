@@ -2,6 +2,16 @@ This site is only available in Japanese.
 
 ***
 
+### 開発動作環境
+#### Windows版 
+Windows 10(22H2)以降 64bitのみ 最低RAM 8GB以上
+
+#### Windows版 
+MacOS Gig Sur以降 最低RAM 8GB以上
+
+#### Linux版 
+Arch Linuxとその派生、Debianとその派生、Ubuntu22以降 64bitのみ 最低RAM 8GB以上
+
 ### node.jsのインストール
 ※注意
 2023.12現在、node.js(最新版)はバージョン20で、GiHub Desktop 開発環境は3.3.7 beta 2からバージョン20(LTS)が対象になり、反面バージョン18未満は非対象になった。
