@@ -29,14 +29,14 @@ Windowsでは n が使えないので、公式ページからLTS版をダウン�
 https://nodejs.org/download/release/v18.19.0/
 
 
-### Visual Studio Code、GitHub Desktop をインストールしておく
+### Visual Studio Code、GitHub Desktop のインストール 
 VS Codeの拡張機能のおすすめは以下の通り
 - Japanese Language Pack for Visual Studio Code
 - Markdown Preview Mermaid Support
 - ESLint
 - Sort lines
 
-### Yarnをインストールする
+### Yarnのインストール
 npmからのインストールが簡単だと思う
 ```
 sudo npm yarn install -g
