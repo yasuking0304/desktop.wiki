@@ -31,6 +31,9 @@ https://github.com/yasuking0304/desktop/tree/main
 Linux版(Garuda Linux KDE/Plasma 最新版、Deepin V23beta2で確認済み)<br>
 https://github.com/yasuking0304/desktop/tree/linux-main
 
+
+***
+
 以下ドキュメント
 
 [I tried made a multilingual platform for GitHub Desktop](https://github.com/yasuking0304/desktop/wiki/I-tried-made-a-multilingual-platform-for-github-desktop)
