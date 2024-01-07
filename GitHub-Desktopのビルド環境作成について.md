@@ -83,7 +83,14 @@ NPMスクリプトから、``start:prod``を実行する(Macの場合、成果�
 
 ### 既知の問題
 
-【現象】
+**【現象1】**
+
+Mac でビルドすると、メニューが英語のまま
+
+【手順】
+
+
+**【現象2】**
 
 独自ビルドしたアプリでサインインできない問題
 
@@ -131,4 +138,8 @@ Settings → 左ペインの「Integrations」下にある Applications → 「A
 build:prodでビルドしても、 app -> package.json -> vesion に``test``の文字が含まれていたり、未知のバージョンの場合、GitHubサーバーにはDevelopmentで認識される。
 ![cap_2023_12_31](https://github.com/desktop/desktop/assets/111163564/5ad9a64f-e643-4114-965c-828c8f67948a)
 
-この場合、headerの ``x-github-desktop-auth`` ではなく ``x-github-desktop-dev-auth`` で応答しないといけない。
+この場合、headerは ``x-github-desktop-auth`` ではなく ``x-github-desktop-dev-auth`` で応答しないといけない。
+
+このためコミュニティビルドでは、意図して ``x-github-desktop-dev-auth`` に改変している。
+
+具体的には app -> src -> main-process -> main.ts の　106行目を変更している。
