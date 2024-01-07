@@ -156,4 +156,4 @@ build:prodでビルドしても、 app -> package.json -> vesion に``test``の�
 
 このためコミュニティビルドでは、意図して ``x-github-desktop-dev-auth`` に改変している。
 
-具体的には app -> src -> main-process -> main.ts の　106行目を変更している。
+具体的には app -> src -> main-process -> main.ts の　105行目を変更している。
