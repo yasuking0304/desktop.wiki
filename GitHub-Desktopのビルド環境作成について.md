@@ -92,9 +92,7 @@ NPMスクリプトから、``start:prod``を実行する(Macの場合、成果�
 ダイアログ上のキャンセルボタンは機能しないがダイアログ右上の×ボタンは効く。
 
 【手順】
-
-具体的には自分のGitHubページの
-Settings → 左ペインの「Integrations」下にある Applications → 「Authorized OAuth Apps」タブで確認できる。
+メニュー ファイル → オプション → アカウント でサインアウトして再度サインインする
 
 
 【備考】
@@ -124,6 +122,9 @@ app\src\lib\stores\sign-in-store.ts
 ```
 【原因】
 ベータ版でビルドしたアプリは、GitHubには「GitHub Desktop」ではなく「The GitHub Desktop Development App」として認識される。
+
+具体的には自分のGitHubページの
+Settings → 左ペインの「Integrations」下にある Applications → 「Authorized OAuth Apps」タブで確認できる。
 
 build:prodでビルドしても、 app -> package.json -> vesion に``test``の文字が含まれていたり、未知のバージョンの場合、GitHubサーバーにはDevelopmentで認識される。
 ![cap_2023_12_31](https://github.com/desktop/desktop/assets/111163564/5ad9a64f-e643-4114-965c-828c8f67948a)
