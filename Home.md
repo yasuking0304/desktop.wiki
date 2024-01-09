@@ -9,13 +9,13 @@ This site is only available in Japanese.
 Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
 
-Mac版(MacOS Intel版)<br>
+Mac版(MacOS x64版)<br>
 https://drive.google.com/file/d/14CWimH5sKtTuIpITcBKoDc4WA_EScr2y/view?usp=drive_link
 
 Linux Intel版は準備中です。<br>
 AppImage版とdeb版を検討しています。
 
-Windows ARM版、MacOS M1/M2版、Linux ARM版は配布予定はありません<br>
+Windows ARM版、MacOS ARM版、Linux ARM版は配布予定はありません<br>
 
 ※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行しない場合、メニューが日本語化されません。
 
