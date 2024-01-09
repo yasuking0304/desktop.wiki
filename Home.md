@@ -6,7 +6,7 @@ This site is only available in Japanese.
 
 マルチランゲージプラットホーム版のバイナリーリリースは3.3.7beta-2です。(2024/01/06現在)<br>
 
-Windows版(Windows AMD64版)<br>
+Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
 
 Mac版(MacOS Intel版)<br>
