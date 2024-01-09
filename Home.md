@@ -17,7 +17,7 @@ AppImage版とdeb版を検討しています。
 
 Windows ARM版、MacOS ARM版、Linux ARM版のバイナリ配布予定はありません<br>
 
-※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行しない場合、メニューが日本語化されません。
+※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行しない場合、メニューが日本語化されません。実行は一回だけでOKです。
 
 ***
 
