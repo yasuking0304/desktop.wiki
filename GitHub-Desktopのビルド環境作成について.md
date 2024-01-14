@@ -173,5 +173,7 @@ Linux上でコミュニティビルド版を使用したのち、Debianのスト
 経緯はこちら
 https://github.com/yasuking0304/desktop/issues/17
 
+shiftkeyさんはこの現象に気づいていたためか、Linux Fork版はしばらくElectronのバージョンを上げていなかったが、マルチランゲージ版はWin/Mac版とほぼ同一ソースで動作させることを目的にしていたためElectronのバージョンは上げている。
+
 対応策はない。
 
