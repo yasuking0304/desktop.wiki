@@ -6,7 +6,7 @@ This site is only available in Japanese.
 #### Windows版 
 Windows 10(22H2)以降 64bitのみ 最低RAM 8GB以上
 
-#### Windows版 
+#### MacOS版 
 MacOS Gig Sur以降 最低RAM 8GB以上
 
 #### Linux版 
