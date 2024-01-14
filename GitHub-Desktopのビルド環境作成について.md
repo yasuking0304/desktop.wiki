@@ -154,7 +154,11 @@ build:prodでビルドしても、 app -> package.json -> vesion に``test``の�
 
 この場合、headerは ``x-github-desktop-auth`` ではなく ``x-github-desktop-dev-auth`` で応答しないといけない。
 
-このためコミュニティビルドでは、意図して ``x-github-desktop-dev-auth`` に改変している。
+これは昔からGitHub Desktopをコミュニティビルドする人には避けて通れないので本家のissueで説明済み。
+
+https://github.com/desktop/desktop/issues/11410#issuecomment-1872924345
+
+なお、コミュニティビルドでは、意図して ``x-github-desktop-dev-auth`` に改変している。
 
 具体的には app -> src -> main-process -> main.ts の　105行目を変更している。
 
