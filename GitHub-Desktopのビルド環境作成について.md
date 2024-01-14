@@ -164,7 +164,11 @@ Linux上でコミュニティビルド版を使用したのち、Debianのスト
 
 【備考】
 
-理由は、Version 3.3.4からReactとElectronのバージョンが上がり、LocalStorageの互換性が過去互換しか維持されておらず、新しい設定を古いバージョンでは読み込めずリセットされる。
+理由は、Electronのバージョンが22.0から上がり、LocalStorageの互換性が過去互換しか維持されておらず、新しい設定を古いバージョンでは読み込めずリセットされる。
+
+経緯はこちら
+
+https://github.com/yasuking0304/desktop/issues/17
 
 対応策はない。
 
