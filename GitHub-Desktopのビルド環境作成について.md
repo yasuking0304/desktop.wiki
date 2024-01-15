@@ -164,7 +164,7 @@ https://github.com/desktop/desktop/issues/11410#issuecomment-1872924345
 
 **【現象3】**
 
-Linux上でコミュニティビルド版を使用したのち、Debianのストア版(バージョン3.2.7)を使用すると設定が吹っ飛ぶ
+Linux上でコミュニティビルド版を使用したのち、Debianのストア版(バージョン3.2.5-linux)を使用すると設定が吹っ飛ぶ
 
 【備考】
 
