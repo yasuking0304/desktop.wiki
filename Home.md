@@ -21,7 +21,7 @@ Windows ARM版、MacOS ARM版、Linux ARM版のバイナリ配布予定はあり
 
 ***
 
-マルチランゲージプラットホーム 安定版の最新はWin/Mac版は3.3.4、Linux版は3.3.4です。(2023/11/10現在)<br>
+マルチランゲージプラットホーム 安定版の最新はWin/Mac版は3.3.7、Linux版は3.3.7です。(2024/01/18現在)<br>
 ソースの提供のみです。
 
 Windows/Mac版(Windows10とMacOS Montereyで確認済み)<br>
