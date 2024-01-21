@@ -14,6 +14,7 @@ https://drive.google.com/file/d/14CWimH5sKtTuIpITcBKoDc4WA_EScr2y/view?usp=drive
 
 Linux x64版(AppImage)<br>
 https://drive.google.com/file/d/1pa5UZZI7cf5LlWCImsyBejYXNrbD2nXI/view?usp=drive_link
+
 deb版リリースは検討中です。
 
 Windows ARM版、MacOS ARM版、Linux ARM版のバイナリ配布予定はありません<br>
