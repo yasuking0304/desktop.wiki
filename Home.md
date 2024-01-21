@@ -30,7 +30,7 @@ Windows/Mac版(Windows10とMacOS Montereyで確認済み)<br>
 https://github.com/yasuking0304/desktop/tree/main
 
 
-Linux版(Garuda Linux KDE/Plasma 最新版、Deepin V23beta2で確認済み)<br>
+Linux版(Garuda Linux Dragonized 最新版、Deepin V23beta2で確認済み)<br>
 https://github.com/yasuking0304/desktop/tree/linux-main
 
 
