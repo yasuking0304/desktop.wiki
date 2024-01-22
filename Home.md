@@ -4,7 +4,7 @@ This site is only available in Japanese.
 
 ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。
 
-マルチランゲージプラットホーム版のバイナリーリリースは3.3.7です。(2024/01/21現在)<br>
+マルチランゲージプラットホーム版のバイナリーリリースは3.3.9-beta1です。(2024/01/22現在)<br>
 
 Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
