@@ -8,9 +8,6 @@ This site is only available in Japanese.
 Windows/Mac版が3.3.9です。(2024/02/24現在)<br>
 Linux版は3.3.9です。(2024/02/24現在)<br>
 
-※3.3.9beta-1から2にかけて差分比較ロジックに手が入っておりアプリがクラッシュする場合も認識しています。<br>
-　テスト目的以外には導入しないことをお勧めします。
-
 Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
 
