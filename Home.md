@@ -5,8 +5,8 @@ This site is only available in Japanese.
 ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。
 
 マルチランゲージプラットホーム development版のバイナリーリリースは<br>
-Windows/Mac版が3.3.9-beta2です。(2024/02/19現在)<br>
-Linux版は3.3.9-beta2です。(2024/02/20現在)<br>
+Windows/Mac版が3.3.9です。(2024/02/24現在)<br>
+Linux版は3.3.9です。(2024/02/24現在)<br>
 
 ※3.3.9beta-1から2にかけて差分比較ロジックに手が入っておりアプリがクラッシュする場合も認識しています。<br>
 　テスト目的以外には導入しないことをお勧めします。
@@ -18,7 +18,7 @@ Mac版(MacOS x64版)<br>
 https://drive.google.com/file/d/14CWimH5sKtTuIpITcBKoDc4WA_EScr2y/view?usp=drive_link
 
 Linux x64版(AppImage)<br>
-https://drive.google.com/file/d/16ck8Ar0nOfqIbXwJi8Xlng7tr9LjB7Sy/view?usp=drive_link
+https://drive.google.com/file/d/1PwgQl0tjxR6-6P5fLl_JPdm1aYpW2aO5/view?usp=drive_link
 
 deb版リリースは検討中です。
 
@@ -28,7 +28,7 @@ Windows ARM版、MacOS ARM版、Linux ARM版のバイナリ配布予定はあり
 
 ***
 
-マルチランゲージプラットホーム 安定版の最新はWin/Mac版は3.3.7、Linux版は3.3.7です。(2024/01/18現在)<br>
+マルチランゲージプラットホーム 安定版の最新は3.3.9です。(2024/02/24現在)<br>
 
 Windows/Mac版(Windows10とMacOS Montereyで確認済み)<br>
 https://github.com/yasuking0304/desktop/tree/main
@@ -44,7 +44,7 @@ https://drive.google.com/file/d/1EY6c2QdhyjasrxgBMgbdUwlNF2hN8aHE/view?usp=drive
 https://drive.google.com/file/d/1V1Fnx_JUs2z27wrSzfOOaouzEOSzXTj2/view?usp=drive_link
 
 インストーラー Linux x64版(AppImage)<br>
-https://drive.google.com/file/d/1gYgLkjVItTB60JVo_J79O309k7F7nQB4/view?usp=drive_link
+https://drive.google.com/file/d/1Rb5aAjUTa0yULyvKz-fMOTe-Wz3Lkzhm/view?usp=drive_link
 
 ***
 
