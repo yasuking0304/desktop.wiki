@@ -15,7 +15,7 @@ Mac版(MacOS x64版)<br>
 https://drive.google.com/file/d/14CWimH5sKtTuIpITcBKoDc4WA_EScr2y/view?usp=drive_link
 
 Linux x64版(AppImage)<br>
-https://drive.google.com/file/d/1PwgQl0tjxR6-6P5fLl_JPdm1aYpW2aO5/view?usp=drive_link
+https://drive.google.com/file/d/13OCvwXGbU_yf97ZFOC9_q8V85LpuwE8P/view?usp=drive_link
 
 deb版リリースは検討中です。
 
