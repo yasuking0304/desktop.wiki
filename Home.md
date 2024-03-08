@@ -5,7 +5,7 @@ This site is only available in Japanese.
 ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。
 
 マルチランゲージプラットホーム development版のバイナリーリリースは<br>
-Windows/Mac版が3.3.9です。(2024/02/27現在)<br>
+Windows/Mac版が3.3.12-beta1です。(2024/03/08現在)<br>
 Linux版は3.3.9です。(2024/02/27現在)<br>
 
 Windows版(Windows x64版)<br>
