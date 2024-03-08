@@ -28,7 +28,7 @@ Windows ARM版、MacOS ARM版、Linux ARM版のバイナリ配布予定はあり
 マルチランゲージプラットホーム 安定版の最新は3.3.9です。(2024/02/27現在)<br>
 ※翻訳のデグレがあったため、2/24版をインストールされたかたは再インストールをお願いします<br>
 
-Windows/Mac/Linux版版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版、Deepin V23 beta3 で確認済み)<br>
+Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版、Deepin V23 beta3 で確認済み)<br>
 https://github.com/yasuking0304/desktop/tree/main
 
 
