@@ -4,6 +4,22 @@ This site is only available in Japanese.
 
 ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。
 
+マルチランゲージプラットホーム 安定版の最新は3.3.11です。(2024/03/13現在)<br>
+
+Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版、Deepin V23 beta3 で確認済み)<br>
+https://github.com/yasuking0304/desktop/tree/main
+
+インストーラー Windows版(Windows x64版)<br>
+https://drive.google.com/file/d/1EY6c2QdhyjasrxgBMgbdUwlNF2hN8aHE/view?usp=drive_link
+
+インストーラー Mac版(MacOS x64版)<br>
+https://drive.google.com/file/d/1V1Fnx_JUs2z27wrSzfOOaouzEOSzXTj2/view?usp=drive_link
+
+インストーラー Linux x64版(AppImage)<br>
+https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive_link
+
+***
+
 マルチランゲージプラットホーム development版のバイナリーリリースは<br>
 Windows/Mac版が3.3.12-beta1です。(2024/03/08現在)<br>
 Linux版は3.3.12-beta1です。(2024/03/08現在)<br>
@@ -22,27 +38,6 @@ deb版リリースは検討中です。
 Windows ARM版、MacOS ARM版、Linux ARM版のバイナリ配布予定はありません<br>
 
 ※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行しない場合、メニューが日本語化されません。実行は一回だけでOKです。
-
-***
-
-マルチランゲージプラットホーム 安定版の最新は3.3.9です。(2024/02/27現在)<br>
-※翻訳のデグレがあったため、2/24版をインストールされたかたは再インストールをお願いします<br>
-
-Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版、Deepin V23 beta3 で確認済み)<br>
-https://github.com/yasuking0304/desktop/tree/main
-
-
-【expired】Linux版(3.3.9で統合済みのため、将来このブランチは削除されます)<br>
-https://github.com/yasuking0304/desktop/tree/linux-main
-
-インストーラー Windows版(Windows x64版)<br>
-https://drive.google.com/file/d/1EY6c2QdhyjasrxgBMgbdUwlNF2hN8aHE/view?usp=drive_link
-
-インストーラー Mac版(MacOS x64版)<br>
-https://drive.google.com/file/d/1V1Fnx_JUs2z27wrSzfOOaouzEOSzXTj2/view?usp=drive_link
-
-インストーラー Linux x64版(AppImage)<br>
-https://drive.google.com/file/d/1Rb5aAjUTa0yULyvKz-fMOTe-Wz3Lkzhm/view?usp=drive_link
 
 ***
 
