@@ -15,6 +15,9 @@ https://drive.google.com/file/d/1EY6c2QdhyjasrxgBMgbdUwlNF2hN8aHE/view?usp=drive
 インストーラー Mac版(MacOS x64版)<br>
 https://drive.google.com/file/d/1V1Fnx_JUs2z27wrSzfOOaouzEOSzXTj2/view?usp=drive_link
 
+※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行してください。<br>
+実行は一回だけでOKです。実行しない場合、メニューが日本語化されません。
+
 インストーラー Linux x64版(AppImage)<br>
 https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive_link
 
@@ -36,8 +39,6 @@ https://drive.google.com/file/d/1giAa0dszSBCw77HKuwWpLgXt454UNH-9/view?usp=drive
 deb版リリースは検討中です。
 
 Windows ARM版、MacOS ARM版、Linux ARM版のバイナリ配布予定はありません<br>
-
-※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行しない場合、メニューが日本語化されません。実行は一回だけでOKです。
 
 ***
 
