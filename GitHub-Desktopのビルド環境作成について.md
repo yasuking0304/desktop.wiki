@@ -57,7 +57,7 @@ xcode-select --install
 ![WS000010](https://user-images.githubusercontent.com/111163564/191871952-9972e985-2d73-446b-a6b7-b9f7a2ba6de0.JPG)
 
 - Linuxの場合  
-　1. <kbd><> Code ▼</kbd>ボタンをクリックし、開いたメニューから HTTPS - "https://github.com/yasuking0304/desktop.git" 右横のコピーボタンをクリック
+　1. <kbd><> Code ▼</kbd>ボタンをクリックし、開いたメニューから HTTPS - "https://github.com/yasuking0304/desktop.git" 右横のコピーボタンをクリック<br>
 　2. GitHub Desktop を開き、 メニューから Clone Reposiory を選択し、表示されたダイアログのテキストボックスに Ctrl + V でペーストする
 
 ![WS000017](https://github.com/yasuking0304/desktop/assets/111163564/aedbc2ec-89ed-491e-9bbc-dd64474c3097)
