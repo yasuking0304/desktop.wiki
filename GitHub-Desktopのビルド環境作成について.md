@@ -62,18 +62,10 @@ xcode-select --install
 
 ![WS000017](https://github.com/yasuking0304/desktop/assets/111163564/aedbc2ec-89ed-491e-9bbc-dd64474c3097)
 
-### i18nextをインストールする
-なお、バージョン22以降ではエラーが表示されるので、21.9.1 を導入する
+### i18nextとJSONファイル作成のためi8next-parserをインストールする
 ```
-yarn add i8next@21.9.1
-```
-もし、下記コマンドで22.xxがインストールされている場合、バージョンダウンを行う
-```
-yarn list i18next
-```
-バージョンダウンコマンドは以下のとおり
-```
-yarn upgrade in8next@21.9.1
+yarn add i8next
+yarn add i8next-parser
 ```
 
 
