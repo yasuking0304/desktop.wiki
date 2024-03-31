@@ -65,7 +65,7 @@ xcode-select --install
 ### i18nextとJSONファイル作成のためi8next-parserをインストールする
 ```
 yarn add i8next
-yarn add i8next-parser
+yarn add --dev i8next-parser
 ```
 
 
