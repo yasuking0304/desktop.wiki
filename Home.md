@@ -12,11 +12,9 @@ https://github.com/yasuking0304/desktop/tree/main
 インストーラー Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1EY6c2QdhyjasrxgBMgbdUwlNF2hN8aHE/view?usp=drive_link
 
-**※2024.4.1 ただいま、main の GitHub Desktop-x64.zip について Googleから [マルウェアおよび同様の悪質なコンテンツに関するポリシー]に違反している可能性のあるコンテンツの報告を受けています。ダウンロードは行わないでください(dev版は大丈夫です)。**<br>
-<del>
+**※Googleから [マルウェアおよび同様の悪質なコンテンツに関するポリシー]に違反している可能性のあるコンテンツの報告を受けてたためmainを再ビルドしたものに置き換えています**<br>
 インストーラー Mac版(MacOS x64版)<br>
-https://drive.google.com/file/d/1V1Fnx_JUs2z27wrSzfOOaouzEOSzXTj2/view?usp=drive_link
-</del>
+https://drive.google.com/file/d/1Ca73oW6JLq4LAPHUtnQ95gy_wFVbHa3O/view?usp=drive_link
 
 ※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行してください。<br>
 実行は一回だけでOKです。実行しない場合、メニューが日本語化されません。
