@@ -32,7 +32,10 @@ Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
 
 Mac版(MacOS x64版)<br>
-https://drive.google.com/file/d/14CWimH5sKtTuIpITcBKoDc4WA_EScr2y/view?usp=drive_link
+https://drive.google.com/file/d/1wa9XUcsR9e4V6PYpJZk4m6s4-nqC-fBg/view?usp=drive_link
+
+※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行してください。<br>
+実行は一回だけでOKです。実行しない場合、メニューが日本語化されません。
 
 Linux x64版(AppImage)<br>
 https://drive.google.com/file/d/1giAa0dszSBCw77HKuwWpLgXt454UNH-9/view?usp=drive_link
