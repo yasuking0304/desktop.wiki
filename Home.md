@@ -12,7 +12,7 @@ https://github.com/yasuking0304/desktop/tree/main
 インストーラー Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1EY6c2QdhyjasrxgBMgbdUwlNF2hN8aHE/view?usp=drive_link
 
-**※Mac版はGoogleから [マルウェアおよび同様の悪質なコンテンツに関するポリシー]に違反している可能性のあるコンテンツの報告を受けたためmainを再ビルドしたものに置き換えています**<br>
+**※Mac版はGoogleから [マルウェアおよび同様の悪質なコンテンツに関するポリシー]に違反している可能性のあるコンテンツの報告を繰り返し受けたためしばらく公開停止です**<br>
 インストーラー Mac版(MacOS x64版)<br>
 https://drive.google.com/file/d/1Ca73oW6JLq4LAPHUtnQ95gy_wFVbHa3O/view?usp=drive_link
 
@@ -32,6 +32,7 @@ Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
 
 Mac版(MacOS x64版)<br>
+**※Mac版はGoogleから [マルウェアおよび同様の悪質なコンテンツに関するポリシー]に違反している可能性のあるコンテンツの報告を繰り返し受けたためしばらく公開停止です**<br>
 https://drive.google.com/file/d/1RvYt0fVxKGKcO8a3mrnqYHIAfGBIdub1/view?usp=drive_link
 
 ※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行してください。<br>
