@@ -4,7 +4,7 @@ This site is only available in Japanese.
 
 ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。
 
-マルチランゲージプラットホーム 安定版の最新は3.3.13です。(2024/04/04現在)<br>
+マルチランゲージプラットホーム 安定版の最新は3.3.14です。(2024/04/04現在)<br>
 
 Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版、Deepin V23 beta3 で確認済み)<br>
 https://github.com/yasuking0304/desktop/tree/main
