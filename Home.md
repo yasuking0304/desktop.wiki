@@ -12,7 +12,7 @@ https://github.com/yasuking0304/desktop/tree/main
 インストーラー Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1EY6c2QdhyjasrxgBMgbdUwlNF2hN8aHE/view?usp=drive_link
 
-**※Mac版はGoogleから [マルウェアおよび同様の悪質なコンテンツに関するポリシー]に違反している可能性のあるコンテンツの報告を繰り返し受けたためOneDriveからの提供です**<br>
+**※Mac版OneDriveからの提供です**<br>
 インストーラー Mac版(MacOS x64版)<br>
 https://1drv.ms/u/s!AvUs1OPxtUH6gaMk9C6QRZZFMEihXw
 
