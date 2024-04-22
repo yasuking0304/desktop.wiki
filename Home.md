@@ -14,7 +14,7 @@ https://drive.google.com/file/d/1EY6c2QdhyjasrxgBMgbdUwlNF2hN8aHE/view?usp=drive
 
 **※Mac版OneDriveからの提供です**<br>
 インストーラー Mac版(MacOS x64版)<br>
-https://1drv.ms/u/s!AvUs1OPxtUH6gaMk9C6QRZZFMEihXw
+<iframe src="https://1drv.ms/u/c/fa41b5f1e3d42cf5/IQP1LNTj8bVBIID6pVEAAAAAAUDd-2pNh5uI8Dfm2umPewQ" width="98" height="120" frameborder="0" scrolling="no"></iframe>
 
 ※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行してください。<br>
 実行は一回だけでOKです。実行しない場合、メニューが日本語化されません。
