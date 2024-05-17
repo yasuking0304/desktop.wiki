@@ -26,7 +26,7 @@ https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive
 
 マルチランゲージプラットホーム development版のバイナリーリリースは<br>
 Windows版は3.3.19-beta1です。(2024/05/17現在)<br>
-Mac版は3.3.15-beta1です。(2024/04/20現在)<br>
+Mac版は3.3.19-beta1です。(2024/05/17現在)<br>
 Linux版は3.3.15-beta1です。(2024/04/21現在) ※3.3.17ではログインできない問題がありロールバックしています<br>
 
 Windows版(Windows x64版)<br>
@@ -34,7 +34,7 @@ https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive
 
 **※Mac版はOneDriveでの公開です**<br>
 Mac版(MacOS x64版)<br>
-https://1drv.ms/u/s!AvUs1OPxtUH6gaMlyFVsg5LAh8xoMg
+https://1drv.ms/u/c/fa41b5f1e3d42cf5/EfUs1OPxtUEggPqlUQAAAAABh4YIIF-5EnE6StETRb68IQ?e=vsxrmd
 
 ※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行してください。<br>
 実行は一回だけでOKです。実行しない場合、メニューが日本語化されません。
