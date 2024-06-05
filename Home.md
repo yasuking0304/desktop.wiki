@@ -4,7 +4,7 @@ This site is only available in Japanese.
 
 ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。
 
-マルチランゲージプラットホーム 安定版の最新はWindows/Mac版は3.3.18です。(2024/05207現在)<br>
+マルチランゲージプラットホーム 安定版の最新はWindows/Mac版は3.3.18です。(2024/05/27現在)<br>
 Linux版は3.3.14です。(2024/04/17現在)<br>
 
 Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版、Deepin V23 beta3 で確認済み)<br>
@@ -26,9 +26,9 @@ https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive
 ***
 
 マルチランゲージプラットホーム development版のバイナリーリリースは<br>
-Windows版は3.3.19-beta1です。(2024/05/17現在)<br>
+Windows版は3.4.1-beta1です。(2024/06/06現在)<br>
 Mac版は3.3.19-beta1です。(2024/05/17現在)<br>
-Linux版は3.3.15-beta1です。(2024/04/21現在) ※3.3.17ではログインできない問題がありロールバックしています<br>
+Linux版は3.4.1-beta1です。(2024/06/06現在) ※ログインできない問題は解決しています<br>
 
 Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
