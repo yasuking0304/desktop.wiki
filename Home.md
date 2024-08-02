@@ -27,7 +27,7 @@ https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive
 
 マルチランゲージプラットホーム development版のバイナリーリリースは<br>
 Windows版は3.4.3です。(2024/08/01現在)<br>
-Mac版は3.4.2です。(2024/06/28現在)<br>
+Mac版は3.4.3です。(2024/08/02現在)<br>
 Linux版は3.4.1です。(2024/06/08現在) ※ログインできない問題は解決しています。ただしDeepin V23 RCでログインできない問題が存在します<br>
 
 Windows版(Windows x64版)<br>
