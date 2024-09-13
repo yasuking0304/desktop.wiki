@@ -4,7 +4,7 @@ This site is only available in Japanese.
 
 ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。
 
-マルチランゲージプラットホーム 安定版の最新はWindows/Mac版は3.4.3です。(2024/08/04現在)<br>
+マルチランゲージプラットホーム 安定版の最新はWindows/Mac版は3.4.5です。(2024/09/14現在)<br>
 申し訳ございませんがLinux開発PCが2台とも故障したため3.4.1から進展ないです。(2024/06/08現在)<br>
 
 Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版、Deepin V23 beta3 で確認済み)<br>
