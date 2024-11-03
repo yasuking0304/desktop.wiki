@@ -5,7 +5,7 @@ This site is only available in Japanese.
 ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。
 
 マルチランゲージプラットホーム 安定版の最新はWindows/Mac版は3.4.8です。(2024/10/30現在)<br>
-Linux開発PCは1台新規に作成したものの、認証周りが3.4.2から大幅に変更されてLinux対応されていないため3.4.1から進展ないです。(2024/06/08現在)<br>
+Linux版は3.4.8です。(2024/11/03現在)<br>
 
 Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版、Deepin V23 beta3 で確認済み)<br>
 https://github.com/yasuking0304/desktop/tree/main
@@ -28,7 +28,7 @@ https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive
 マルチランゲージプラットホーム development版のバイナリーリリースは<br>
 Windows版は3.4.8です。(2024/10/30現在)<br>
 Mac版は3.4.8です。(2024/10/30現在)<br>
-Linux版は3.4.1です。(2024/06/08現在) ※ログインできない問題は解決しています。ただしDeepin V23 RCでログインできない問題が存在します<br>
+Linux版は3.4.8です。(2024/11/03現在)<br>
 
 Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
