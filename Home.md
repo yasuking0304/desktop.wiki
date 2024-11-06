@@ -7,7 +7,7 @@ This site is only available in Japanese.
 マルチランゲージプラットホーム 安定版の最新はWindows/Mac版は3.4.8です。(2024/10/30現在)<br>
 Linux版は3.4.8です。(2024/11/03現在)<br>
 
-Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版、Deepin V23 beta3 で確認済み)<br>
+Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版で確認済み)<br>
 https://github.com/yasuking0304/desktop/tree/main
 
 インストーラー Windows版(Windows x64版)<br>
