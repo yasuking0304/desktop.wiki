@@ -26,9 +26,9 @@ https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive
 ***
 
 マルチランゲージプラットホーム development版のバイナリーリリースは<br>
-Windows版は3.4.9です。(2024/11/08現在)<br>
-Mac版は3.4.9です。(2024/11/08現在)<br>
-Linux版は3.4.9です。(2024/11/09現在)<br>
+Windows版は3.4.10-beta1です。(2024/11/21現在)<br>
+Mac版は3.4.10-beta1です。(2024/11/21現在)<br>
+Linux版は3.4.10-beta1です。(2024/11/21現在)<br>
 
 Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
