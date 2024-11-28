@@ -49,6 +49,9 @@ xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools
 ```
 xcode-select --install
 ```
+### dpkgのインストール(Arch Linux系で、LinuxのAppImageパッケージを作成したい場合)
+debian系かUbuntu系であれば、おそらく初めから dpkg は入っていると思いますが、Arch系 Linuxの場合、Octopi や pacman を使って dpkgをインストールしてください。
+
 
 ### このリポジトリをGitHub Desktopを使ってクローンする
 - Windows/Macの場合  
@@ -62,7 +65,7 @@ xcode-select --install
 
 ![WS000017](https://github.com/yasuking0304/desktop/assets/111163564/aedbc2ec-89ed-491e-9bbc-dd64474c3097)
 
-### i18nextとJSONファイル作成のためi8next-parserをインストールする
+### i18nextとJSONファイル作成のためi8next-parserをインストールする(やらなくてよい)
 ```
 yarn add i8next
 yarn add --dev i8next-parser
