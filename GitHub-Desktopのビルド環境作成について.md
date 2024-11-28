@@ -50,7 +50,7 @@ xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools
 xcode-select --install
 ```
 ### dpkgのインストール(Arch Linux系で、LinuxのAppImageパッケージを作成したい場合)
-debian系かUbuntu系であれば、おそらく初めから dpkg は入っていると思いますが、Arch系 Linuxの場合、Octopi や pacman を使って dpkgをインストールしてください。
+debian系か Ubuntu系であれば、おそらく初めから dpkg は入っていると思うが、Arch系 Linuxの場合、Octopi や pacman を使って dpkgをインストールしておく
 
 
 ### このリポジトリをGitHub Desktopを使ってクローンする
