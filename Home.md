@@ -4,8 +4,8 @@ This site is only available in Japanese.
 
 ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。
 
-マルチランゲージプラットホーム 安定版の最新はWindows/Mac版は3.4.10です。(2024/12/15現在)<br>
-Linux版は3.4.10です。(2024/12/15現在)<br>
+マルチランゲージプラットホーム 安定版の最新はWindows/Mac版は3.4.12です。(2024/12/23現在)<br>
+Linux版は3.4.12です。(2024/12/23現在)<br>
 
 Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版で確認済み)<br>
 https://github.com/yasuking0304/desktop/tree/main
