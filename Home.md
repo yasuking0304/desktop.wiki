@@ -4,7 +4,8 @@ This site is only available in Japanese.
 
 ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。
 
-マルチランゲージプラットホーム 安定版の最新はWindows/Mac版は3.4.12です。(2024/12/23現在)<br>
+※Windows版で3.4.12のデグレードミスにより、左ペインからエディタを開くとエラーになっていました。申し訳ありませんが最新版に差し替えてください。
+マルチランゲージプラットホーム 安定版の最新はWindows/Mac版は3.4.12です。(2025/1/11現在)<br>
 Linux版は3.4.12です。(2024/12/23現在)<br>
 
 Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版で確認済み)<br>
@@ -26,7 +27,8 @@ https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive
 ***
 
 マルチランゲージプラットホーム development版のバイナリーリリースは<br>
-Windows版は3.4.12です。(2024/12/23現在)<br>
+※Windows版で3.4.12のデグレードミスにより、左ペインからエディタを開くとエラーになっていました。申し訳ありませんが最新版に差し替えてください。
+Windows版は3.4.12です。(2024/1/11現在)<br>
 Mac版は3.4.12です。(2024/12/23現在)<br>
 Linux版は3.4.12です。(2024/12/23現在)<br>
 ソースは 3.4.13beta1ですが、ただいま、これを独自ビルドしても動作しません(原因は過渡push中とみられます)。
