@@ -27,7 +27,7 @@ https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive
 
 マルチランゲージプラットホーム development版のバイナリーリリースは<br>
 Windows版は3.4.19です。(2025/4/25現在)<br>
-Mac版は3.4.18です。(2025/4/25現在)<br>
+Mac版は3.4.19です。(2025/4/25現在)<br>
 Linux版は3.4.19です。(2025/4/25現在)<br>
 
 Windows版(Windows x64版)<br>
