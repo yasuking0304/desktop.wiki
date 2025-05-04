@@ -26,9 +26,9 @@ https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive
 ***
 
 マルチランゲージプラットホーム development版のバイナリーリリースは<br>
-Windows版は3.4.20-beta1です。(2025/4/30現在)<br>
-Mac版は3.4.20-beta1です。(2025/5/1現在)<br>
-Linux版は3.4.20-beta1です。(2025/4/30現在)<br>
+Windows版は3.4.20-beta1です。(2025/5/4現在)<br>
+Mac版は3.4.20-beta1です。(2025/5/4現在)<br>
+Linux版は3.4.20-beta1です。(2025/5/4現在)<br>
 
 今回は簡体字対応が中心で、それとともに日本語翻訳の見直しと一部英語版の翻訳リソースバグの修正。
 
