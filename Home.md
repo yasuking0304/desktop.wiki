@@ -1,8 +1,10 @@
+- This is an unofficial binary distribution of a multi-language platform version. Currently supported languages ​​are English, Japanese and Simplified Chinese.
+- ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。現在の対応言語は英語、日本語、簡体字です。
+- 这里我们提供了多语言平台版本的非官方二进制分发版。目前支持的语言有英语、日语、简体中文。
+
 This site is only available in Japanese.
 
 ***
-
-ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。
 
 マルチランゲージプラットホーム 安定版の最新はWindows/Mac版は3.4.19です。(2025/4/25現在)<br>
 Linux版は3.4.19です。(2025/4/25現在)<br>
