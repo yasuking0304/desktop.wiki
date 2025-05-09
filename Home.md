@@ -26,6 +26,10 @@ https://1drv.ms/u/c/fa41b5f1e3d42cf5/EfUs1OPxtUEggPqkUQAAAAABVt4rmUD8_lbla7jT_sb
 https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive_link
 
 ***
+- This is an unofficial binary distribution of a multi-language platform version. Currently supported languages ​​are English, Japanese, Simplified Chinese and Korean(Beta translation).
+- ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。現在の対応言語は英語、日本語、簡体字、韓国語(β翻訳版)です。
+- 这里我们提供了多语言平台版本的非官方二进制分发版。目前支持的语言有英语、日语、简体中文和韩语（测试翻译版本）。
+
 
 マルチランゲージプラットホーム development版のバイナリーリリースは<br>
 Windows版は3.4.20-beta1です。(2025/5/7現在)<br>
