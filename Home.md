@@ -28,7 +28,7 @@ https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive
 ***
 - This is an unofficial binary distribution of a multi-language platform development version. Currently supported languages ​​are English, Japanese, Simplified Chinese and Korean(Beta translation).
 - ここでは非公式マルチランゲージプラットホーム developmentバージョンのバイナリー配布を行っています。現在の対応言語は英語、日本語、簡体字、韓国語(β翻訳版)です。
-- 这是一个非官方的多语言平台开发版本二进制分发版。目前支持的语言有英语、日语、简体中文、韩语（beta翻译版）。
+- 这是一个非官方的多语言平台开发版本二进制分发版。目前支持的语言有英语、日语、简体中文、韩语(beta翻译版)。
 
 Windows is 3.4.20-beta1(Latest 2025/5/9)<br>
 Mac is 3.4.20-beta1(Latest 2025/5/9)<br>
