@@ -26,13 +26,14 @@ https://1drv.ms/u/c/fa41b5f1e3d42cf5/EfUs1OPxtUEggPqkUQAAAAABVt4rmUD8_lbla7jT_sb
 https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive_link
 
 ***
-- This is an unofficial binary distribution of a multi-language platform development version. Currently supported languages ​​are English, Japanese, Simplified Chinese and Korean(Beta translation).
-- ここでは非公式マルチランゲージプラットホーム developmentバージョンのバイナリー配布を行っています。現在の対応言語は英語、日本語、簡体字、韓国語(β翻訳版)です。
-- 这是一个非官方的多语言平台开发版本二进制分发版。目前支持的语言有英语、日语、简体中文、韩语(beta翻译版)。
+- This is an unofficial binary distribution of a multi-language platform development version. Currently supported languages ​​are English, Japanese, Simplified Chinese, Traditional Chinese(Beta translation) and Korean(Beta translation).
+- ここでは非公式マルチランゲージプラットホーム developmentバージョンのバイナリー配布を行っています。現在の対応言語は英語、日本語、簡体字、繫体字(β翻訳版)、韓国語(β翻訳版)です。
+- 这是一个非官方的多语言平台开发版本二进制分发版。目前支持的语言有英语、日语、简体中文、繫体中文(beta翻译版)、韩语(beta翻译版)。
+- 여기에서는 비공식 멀티 랭귀지 플랫폼 development 버전의 바이너리 배포를 실시하고 있습니다. 현재의 대응 언어는 영어, 일본어, 간체자, 견체자(β번역판), 한국어(β번역판)입니다.https://github.com/yasuking0304/desktop/wiki/_new
 
-Windows is 3.4.20-beta1(Latest 2025/5/9)<br>
-Mac is 3.4.20-beta1(Latest 2025/5/9)<br>
-Linux is は3.4.20-beta1(Latest 2025/5/9)<br>
+Windows is 3.4.20-beta1(Latest 2025/5/15)<br>
+Mac is 3.4.20-beta1(Latest 2025/5/15)<br>
+Linux is は3.4.20-beta1(Latest 2025/5/15)<br>
 
 今回は簡体字、ハングル対応が中心で、それとともに日本語翻訳の見直しと一部他言語の翻訳リソースバグの修正。
 
