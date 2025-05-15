@@ -14,19 +14,19 @@ Arch Linuxとその派生、Debianとその派生、Ubuntu22以降 64bitのみ �
 
 ### node.jsのインストール
 ※注意
-2024年1月現在、node.js(最新版)はバージョン22で、GiHub Desktop 開発環境は3.3.7 beta 2からバージョン20までが対象になり、反面バージョン18未満は非対象になった。
+2025年5月現在、node.jsの最新版はバージョン24、LTSは22.15で、GiHub Desktop 開発環境は3.4.19 beta1 からバージョン22.14までが対象になった。
 
-このため、node.jsを最低でもバージョン20にアップグレード、もしくはバージョン21のLTS版を導入している場合ダウングレードが必要となる。
+このため、node.jsを最低でもバージョン22.14にアップグレードが必要となる。
 
 一番簡単なのは、npmからnをインストールして任意のnode.jsを導入する方法。以下にコマンドを記載しておく(macとLinuxで有効)。
 ```
 sudo npm install -g n
 n ls-remote
-sudo n 20.18.0
+sudo n 22.14.0
 ```
 Windowsでは n が使えないので、公式ページからLTS版をダウンロードするか、下記ページを開き、x64 msiインストーラを選択してダウンロードして、実行
 
-https://nodejs.org/download/release/v20.18.0/
+https://nodejs.org/download/release/v22.14.0/
 
 
 ### Visual Studio Code、GitHub Desktop のインストール 
