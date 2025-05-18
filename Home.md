@@ -25,6 +25,12 @@ https://1drv.ms/u/c/fa41b5f1e3d42cf5/EfUs1OPxtUEggPqkUQAAAAABVt4rmUD8_lbla7jT_sb
 インストーラー Linux x64版(AppImage)<br>
 https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive_link
 
+また多言語を利用するのであれば、下記コマンドを実行することをお勧めします。一方はファイルパス256文字以上の対応、もう一方は日本語などのエスケープ処理の中止です。
+```
+git config --global core.longpaths true
+git config --global core.quotepath false
+```
+
 ***
 - This is an unofficial binary distribution of a multi-language platform development version. Currently supported languages ​​are English, Japanese, Simplified Chinese, Traditional Chinese(Beta translation) and Korean(Beta translation).
 - ここでは非公式マルチランゲージプラットホーム developmentバージョンのバイナリー配布を行っています。現在の対応言語は英語、日本語、簡体字、繫体字(β翻訳版)、韓国語(β翻訳版)です。
