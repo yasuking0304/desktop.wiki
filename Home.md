@@ -40,7 +40,7 @@ git config --global core.quotepath false
 
 Windows is 3.4.20-beta2(Latest 2025/5/20)<br>
 Mac is 3.4.20-beta2(Latest 2025/5/20)<br>
-Linux is は3.4.20-beta1(Latest 2025/5/15)<br>
+Linux is は3.4.20-beta2(Latest 2025/5/20)<br>
 
 今回は簡体字、ハングル対応が中心で、それとともに日本語翻訳の見直しと一部他言語の翻訳リソースバグの修正。
 
