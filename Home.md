@@ -39,7 +39,7 @@ git config --global core.quotepath false
 
 
 Windows is 3.4.20-beta3(Latest 2025/5/23)<br>
-Mac is 3.4.20-beta2(Latest 2025/5/20)<br>
+Mac is 3.4.20-beta3(Latest 2025/5/23)<br>
 Linux is は3.4.20-beta3(Latest 2025/5/23)<br>
 
 今回は簡体字、繁体字、ハングル対応が中心。
