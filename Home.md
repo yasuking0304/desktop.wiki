@@ -42,7 +42,8 @@ Windows is 3.4.20-beta3(Latest 2025/5/23)<br>
 Mac is 3.4.20-beta3(Latest 2025/5/23)<br>
 Linux is は3.4.20-beta3(Latest 2025/5/23)<br>
 
-今回は簡体字、繁体字、ハングル対応が中心。
+今回は簡体字、繁体字、ハングル対応と自動アップデート停止がメイン。これからはオリジナル(英語版)のGitHub Desktopに上書きされることはない。
+今のところ最新版の通知は考えてはいないが気が向いたら対応するかも。
 
 Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
