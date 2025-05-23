@@ -38,11 +38,11 @@ git config --global core.quotepath false
 - 여기에서는 비공식 멀티 랭귀지 플랫폼 development 버전의 바이너리 배포를 실시하고 있습니다. 현재의 대응 언어는 영어, 일본어, 간체자, 견체자(β번역판), 한국어(β번역판)입니다.
 
 
-Windows is 3.4.20-beta2(Latest 2025/5/20)<br>
+Windows is 3.4.20-beta3(Latest 2025/5/23)<br>
 Mac is 3.4.20-beta2(Latest 2025/5/20)<br>
-Linux is は3.4.20-beta2(Latest 2025/5/20)<br>
+Linux is は3.4.20-beta3(Latest 2025/5/23)<br>
 
-今回は簡体字、ハングル対応が中心で、それとともに日本語翻訳の見直しと一部他言語の翻訳リソースバグの修正。
+今回は簡体字、繁体字、ハングル対応が中心。
 
 Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
