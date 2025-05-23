@@ -166,18 +166,3 @@ https://github.com/desktop/desktop/issues/11410#issuecomment-1872924345
 
 具体的には app -> src -> main-process -> main.ts の　105行目を変更している。
 
-**【現象3】**
-
-Linux上でコミュニティビルド版を使用したのち、Debianのストア版(バージョン3.2.5-linux)を使用すると設定が吹っ飛ぶ
-
-【備考】
-
-理由は、Electronのバージョンが22.0から上がり、LocalStorageの互換性が過去互換しか維持されておらず、新しい設定を古いバージョンでは読み込めずリセットされる。
-
-経緯はこちら
-https://github.com/yasuking0304/desktop/issues/17
-
-shiftkeyさんはこの現象に気づいていたためか、Linux Fork版はしばらくElectronのバージョンを上げていなかったが、マルチランゲージ版はWin/Mac版とほぼ同一ソースで動作させることを目的にしていたためElectronのバージョンは上げている。
-
-対応策はない。
-
