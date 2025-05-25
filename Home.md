@@ -8,7 +8,7 @@ This site is only available in Japanese.
 ***
 
 マルチランゲージプラットホーム 安定版の最新はWindows/Mac版は3.4.20です。(2025/5/25現在)<br>
-Linux版は3.5.25です。(2025/4/25現在)<br>
+Linux版は3.4.20です。(2025/5/25現在)<br>
 
 まだGitHub Copilotサポートは動作しません。
 
