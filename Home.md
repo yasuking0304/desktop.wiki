@@ -32,10 +32,10 @@ git config --global core.quotepath false
 ```
 
 ***
-- This is an unofficial binary distribution of a multi-language platform development version. Currently supported languages ​​are English, Japanese, Simplified Chinese, Traditional Chinese(Beta translation) and Korean(Beta translation).
-- ここでは非公式マルチランゲージプラットホーム developmentバージョンのバイナリー配布を行っています。現在の対応言語は英語、日本語、簡体字、繫体字(β翻訳版)、韓国語(β翻訳版)です。
-- 这是一个非官方的多语言平台开发版本二进制分发版。目前支持的语言有英语、日语、简体中文、繫体中文(beta翻译版)、韩语(beta翻译版)。
-- 여기에서는 비공식 멀티 랭귀지 플랫폼 development 버전의 바이너리 배포를 실시하고 있습니다. 현재의 대응 언어는 영어, 일본어, 간체자, 견체자(β번역판), 한국어(β번역판)입니다.
+- This is an unofficial binary distribution of a multi-language platform development version. Currently supported languages ​​are English, Japanese, Simplified Chinese, Traditional Chinese and Korean.
+- ここでは非公式マルチランゲージプラットホーム developmentバージョンのバイナリー配布を行っています。現在の対応言語は英語、日本語、簡体字、繫体字、韓国語です。
+- 这是一个非官方的多语言平台开发版本二进制分发版。目前支持的语言有英语、日语、简体中文、繫体中文、韩语。
+- 여기에서는 비공식 멀티 랭귀지 플랫폼 development 버전의 바이너리 배포를 실시하고 있습니다. 현재의 대응 언어는 영어, 일본어, 간체자, 견체자, 한국어입니다.
 
 
 Windows is 3.4.20(Latest 2025/5/25)<br>
