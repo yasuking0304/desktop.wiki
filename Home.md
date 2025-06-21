@@ -25,6 +25,7 @@ https://1drv.ms/u/c/fa41b5f1e3d42cf5/EfUs1OPxtUEggPqkUQAAAAABVt4rmUD8_lbla7jT_sb
 
 ※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行してください。<br>
 実行は一回だけでOKです。実行しない場合、メニューが日本語化されません。
+※ For the MacOS version, please execute the included "setenv_lang_macos.sh" after installation. You only need to run it once.
 
 インストーラー Linux x64版(AppImage)<br>
 https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive_link
