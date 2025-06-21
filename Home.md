@@ -11,7 +11,7 @@ Windows is 3.5.0(Latest 2025/6/20)<br>
 Intel Mac is 3.5.0(Latest 2025/6/20)<br>
 x64 Linux is 3.5.0(Latest 2025/6/20)<br>
 
-GitHub Copilotサポートが受けられるようになりました
+GitHub Copilotサポートが受けられるようになりました。Freeでお使いの方は、GitHub上で、Copilot Freeを有効にすると、コミットタイトルと概要を英語メッセージで仮出力してくれるようになります。企業アカウントをお使いの方は、Copilot Freeを使用してよいか必ず上司かIT担当に問い合わせください。会社によっては、たとえメッセージであってもAI生成を認めていない可能性があります。なおProかPro+が提供されているなら、そちらを有効にすれば自動的に対応されます。ただし1クエリー分のコストは発生することにご注意ください。
 
 Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版で確認済み)<br>
 https://github.com/yasuking0304/desktop/tree/main
