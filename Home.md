@@ -43,9 +43,11 @@ git config --global core.quotepath false
 - 这是一个非官方的多语言平台开发版本二进制分发版。目前支持的语言有英语、日语、简体中文、繫体中文、韩语。
 - 여기에서는 비공식 멀티 랭귀지 플랫폼 development 버전의 바이너리 배포를 실시하고 있습니다. 현재의 대응 언어는 영어, 일본어, 간체자, 견체자, 한국어입니다.
 
-Windows is 3.5.2-beta1(Latest 2025/7/15)<br>
-Intel Mac is 3.5.1(Latest 2025/7/9)<br>
-x64 Linux is 3.5.1(Latest 2025/7/10)<br>
+非公式独自機能として、リモートにプッシュ済みのタグを削除できるようになっています。ただし削除するにあたって注意文を確認してください。
+
+Windows is 3.5.2-beta2(Latest 2025/7/17)<br>
+Intel Mac is 3.5.2-beta2(Latest 2025/7/17)<br>
+x64 Linux is 3.5.2-beta2(Latest 2025/7/17)<br>
 
 Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
