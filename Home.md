@@ -9,8 +9,8 @@ This site is only available in Japanese.
 
 Windows is 3.5.2(Latest 2025/7/24)<br>
 Intel Mac is 3.5.2(Latest 2025/7/24)<br>
-x64 Linux is 3.5.1(Latest 2025/7/10)<br>
-2025.7.24現在、AppImageToolの問題により、Linux版の配布は3.5.1どまりです。
+x64 Linux is 3.5.2(Latest 2025/8/5)<br>
+Linux版の配布は3.5.2よりAppImageToolからelectron-builderに変更になりました。このためショートカットのDescriptionの多言語はとりやめになりました。
 
 GitHub Copilotサポートが受けられるようになりました。Freeでお使いの方は、GitHub上で、Copilot Freeを有効にすると、コミットタイトルと概要を英語メッセージで仮出力してくれるようになります。企業アカウントをお使いの方は、Copilot Freeを使用してよいか必ず上司かIT担当に問い合わせください。会社によっては、たとえメッセージであってもAI生成を認めていない可能性があります。なおProかPro+、Businessが提供されているなら、そちらを有効にすれば自動的に対応されます。ただし1クエリー分のコストは発生することにご注意ください。
 
@@ -48,7 +48,7 @@ git config --global core.quotepath false
 
 Windows is 3.5.2(Latest 2025/7/24)<br>
 Intel Mac is 3.5.2(Latest 2025/7/24)<br>
-x64 Linux is 3.5.2-beta2(Latest 2025/7/17)<br>
+x64 Linux is 3.5.2(Latest 2025/8/5)<br>
 
 Windows版(Windows x64版)<br>
 https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
