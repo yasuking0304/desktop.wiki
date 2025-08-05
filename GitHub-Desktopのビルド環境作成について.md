@@ -182,3 +182,13 @@ Linuxでサインインには成功して画面に戻る再度 オプション �
 
 GPUドライバの問題で ElectronでハードウェアアクセラレーションがONの場合に ローカルストレージが間違ってキャッシュされる
 
+このため、``app\src\main-process\main.ts ``285行付近を修正してある
+
+```TypeScript
+  if (process.env.GITHUB_DESKTOP_DISABLE_HARDWARE_ACCELERATION) {
+```
+↓
+```TypeScript
+  if (process.env.GITHUB_DESKTOP_DISABLE_HARDWARE_ACCELERATION || __LINUX__) {
+```
+
