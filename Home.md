@@ -10,6 +10,8 @@ This site is only available in Japanese.
 Windows is 3.5.2(Latest 2025/7/24)<br>
 Intel Mac is 3.5.2(Latest 2025/7/24)<br>
 x64 Linux is 3.5.2(Latest 2025/8/5)<br>
+3.5.2よりリモートタグの削除に対応するようになりました。ただし削除する際にはどギツイメニューで強く念を押します。
+
 Linux版のAppImage作成は3.5.2よりAppImageToolからelectron-builderに変更になりました。このためショートカットのDescriptionの多言語はとりやめになりました。
 
 Linux版は一部のグラフィックドライバの不安定さによるローカルストレージの書き込み不能になるトラブル対策のためGitHub Desktop上でのハードウェアアクセラレーションを禁止にしています。
