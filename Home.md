@@ -43,37 +43,6 @@ git config --global core.quotepath false
 ```
 
 ***
-- This is an unofficial binary distribution of a multi-language platform development version. Currently supported languages ​​are English, Japanese, Simplified Chinese, Traditional Chinese and Korean.
-- ここでは非公式マルチランゲージプラットホーム developmentバージョンのバイナリー配布を行っています。現在の対応言語は英語、日本語、簡体字、繫体字、韓国語です。
-- 这是一个非官方的多语言平台开发版本二进制分发版。目前支持的语言有英语、日语、简体中文、繫体中文、韩语。
-- 여기에서는 비공식 멀티 랭귀지 플랫폼 development 버전의 바이너리 배포를 실시하고 있습니다. 현재의 대응 언어는 영어, 일본어, 간체자, 견체자, 한국어입니다.
-
-非公式独自機能として、リモートにプッシュ済みのタグを削除できるようになっています。ただし削除するにあたって注意文を確認してください。
-
-Windows is 3.5.3(Latest 2025/10/12)<br>
-Intel Mac is 3.5.3(Latest 2025/10/12)<br>
-x64 Linux is 3.5.2(Latest 2025/8/5)<br>
-
-Windows版(Windows x64版)<br>
-https://drive.google.com/file/d/1e8EFT0gEsGyr8pnmcrMlU7do8LxPPiOI/view?usp=drive_link
-
-**※Mac版はOneDriveでの公開です**<br>
-Mac版(MacOS x64版)<br>
-https://1drv.ms/u/c/fa41b5f1e3d42cf5/EfUs1OPxtUEggPqlUQAAAAABh4YIIF-5EnE6StETRb68IQ
-
-※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行してください。<br>
-実行は一回だけでOKです。実行しない場合、メニューが日本語化されません。
-
-※ For the MacOS version, please execute the included "setenv_lang_macos.sh" after installation. You only need to run it once.
-
-Linux x64版(AppImage)<br>
-https://drive.google.com/file/d/1giAa0dszSBCw77HKuwWpLgXt454UNH-9/view?usp=drive_link
-
-deb版リリースは検討中です。
-
-Windows ARM版、MacOS ARM版、Linux ARM版のバイナリ配布予定はありません<br>
-
-***
 
 以下ドキュメント
 
