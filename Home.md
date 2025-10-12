@@ -7,8 +7,8 @@ This site is only available in Japanese.
 
 ***
 
-Windows is 3.5.2(Latest 2025/7/24)<br>
-Intel Mac is 3.5.2(Latest 2025/7/24)<br>
+Windows is 3.5.3(Latest 2025/10/12)<br>
+Intel Mac is 3.5.3(Latest 2025/10/12)<br>
 x64 Linux is 3.5.2(Latest 2025/8/5)<br>
 3.5.2よりリモートタグの削除に対応するようになりました。ただし削除する際にはどギツイメニューで強く念を押します。
 
@@ -50,8 +50,8 @@ git config --global core.quotepath false
 
 非公式独自機能として、リモートにプッシュ済みのタグを削除できるようになっています。ただし削除するにあたって注意文を確認してください。
 
-Windows is 3.5.2(Latest 2025/7/24)<br>
-Intel Mac is 3.5.2(Latest 2025/7/24)<br>
+Windows is 3.5.3(Latest 2025/10/12)<br>
+Intel Mac is 3.5.3(Latest 2025/10/12)<br>
 x64 Linux is 3.5.2(Latest 2025/8/5)<br>
 
 Windows版(Windows x64版)<br>
