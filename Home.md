@@ -9,7 +9,7 @@ This site is only available in Japanese.
 
 Windows is 3.5.4(Latest 2025/11/8)<br>
 Intel Mac is 3.5.4(Latest 2025/11/8)<br>
-x64 Linux is 3.5.2(Latest 2025/8/5)<br>
+x64 Linux is 3.5.4(Latest 2025/11/16)<br>
 3.5.2よりリモートタグの削除に対応するようになりました。ただし削除する際には強い警告メニューで強く念を押します。
 
 
