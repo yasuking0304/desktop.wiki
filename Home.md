@@ -3,27 +3,27 @@
 - 这里我们提供了多语言平台版本的非官方二进制分发版。目前支持的语言有英语、日语、简体中文、繫体中文、韩语。
 - 여기에서는 비공식 멀티 랭귀지 플랫폼 버전의 바이너리 배포를 실시하고 있습니다. 현재의 대응 언어는 영어, 일본어, 간체 중국어, 번체 중국어, 한국어.
 
-This site is only available in Japanese.
-
-***
+Install Packages is here.
 
 Windows is 3.5.4(Latest 2025/11/8)<br>
+https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHubDesktopSetup-x64.exe
+
 Intel Mac is 3.5.4(Latest 2025/11/8)<br>
+https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHub.Desktop-x64.zip
+
 x64 Linux is 3.5.4(Latest 2025/11/16)<br>
+https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHub.Desktop-x64.zip
+
+***
+This site is only available in Japanese.
+
 3.5.2よりリモートタグの削除に対応するようになりました。ただし削除する際には強い警告メニューで強く念を押します。
 
 
 GitHub Copilotサポートが受けられるようになりました。Freeでお使いの方は、GitHub上で、Copilot Freeを有効にすると、コミットタイトルと概要を英語メッセージで仮出力してくれるようになります。企業アカウントをお使いの方は、Copilot Freeを使用してよいか必ず上司かIT担当に問い合わせください。会社によっては、たとえメッセージであってもAI生成を認めていない可能性があります。なおProかPro+、Businessが提供されているなら、そちらを有効にすれば自動的に対応されます。ただし1クエリー分のコストは発生することにご注意ください。
 
 Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版で確認済み)<br>
-https://github.com/yasuking0304/desktop/tree/main
-
-インストーラー Windows版(Windows x64版)<br>
-https://drive.google.com/file/d/1EY6c2QdhyjasrxgBMgbdUwlNF2hN8aHE/view?usp=drive_link
-
-**※Mac版OneDriveからの提供です**<br>
-インストーラー Mac版(MacOS x64版)<br>
-https://1drv.ms/u/c/fa41b5f1e3d42cf5/EfUs1OPxtUEggPqkUQAAAAABVt4rmUD8_lbla7jT_sb3rw
+https://github.com/yasuking0304/desktop/
 
 ※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行してください。<br>
 実行は一回だけでOKです。実行しない場合、メニューが日本語化されません。
@@ -31,13 +31,7 @@ https://1drv.ms/u/c/fa41b5f1e3d42cf5/EfUs1OPxtUEggPqkUQAAAAABVt4rmUD8_lbla7jT_sb
 ※ For the MacOS version, please execute the included "setenv_lang_macos.sh" after installation. You only need to run it once.
 
 インストーラー Linux x64版(AppImage)<br>
-https://drive.google.com/file/d/1I_0-SPXuSJNAJe4-J0xiYPIGjgYhL8U5/view?usp=drive_link
-
-また多言語を利用するのであれば、下記コマンドを実行することをお勧めします。一方はファイルパス256文字以上の対応、もう一方は日本語などのエスケープ処理の中止です。
-```
-git config --global core.longpaths true
-git config --global core.quotepath false
-```
+https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHub_Desktopx86_64.AppImage
 
 ***
 
