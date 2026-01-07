@@ -8,11 +8,16 @@ Install Packages is here.
 Windows is 3.5.4(Latest 2025/11/8)<br>
 https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHubDesktopSetup-x64.exe
 
+x64 Linux is 3.5.4(Latest 2025/11/16)<br>
+https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHub.Desktop-x64.zip
+
 Intel Mac is 3.5.4(Latest 2025/11/8)<br>
 https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHub.Desktop-x64.zip
 
-x64 Linux is 3.5.4(Latest 2025/11/16)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHub.Desktop-x64.zip
+※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行してください。<br>
+実行は一回だけでOKです。実行しない場合、メニューが日本語化されません。
+
+※ For the MacOS version, please execute the included "setenv_lang_macos.sh" after installation. You only need to run it once.
 
 ***
 This site is only available in Japanese.
@@ -26,15 +31,6 @@ This site is only available in Japanese.
 3.5.2よりGitHub Copilotサポートが受けられるようになりました。Freeでお使いの方は、GitHub上で、Copilot Freeを有効にすると、コミットタイトルと概要を英語メッセージで仮出力してくれるようになります。企業アカウントをお使いの方は、Copilot Freeを使用してよいか必ず上司かIT担当に問い合わせください。会社によっては、たとえメッセージであってもAI生成を認めていない可能性があります。なおProかPro+、Businessが提供されているなら、そちらを有効にすれば自動的に対応されます。ただし1クエリー分のコストは発生することにご注意ください。
 
 Windows/Mac/Linux版(Windows10とMacOS Monterey、Garuda Linux Dragonized 最新版で確認済み)<br>
-https://github.com/yasuking0304/desktop/
-
-※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行してください。<br>
-実行は一回だけでOKです。実行しない場合、メニューが日本語化されません。
-
-※ For the MacOS version, please execute the included "setenv_lang_macos.sh" after installation. You only need to run it once.
-
-インストーラー Linux x64版(AppImage)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHub_Desktopx86_64.AppImage
 
 ***
 
