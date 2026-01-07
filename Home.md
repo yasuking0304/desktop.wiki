@@ -14,10 +14,10 @@ https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHu
 Intel Mac is 3.5.4(Latest 2025/11/8)<br>
 https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHub.Desktop-x64.zip
 
+※ For the MacOS version, please execute the included "setenv_lang_macos.sh" after installation. You only need to run it once.
+
 ※ MacOS 版は、インストール後に同梱してある「[setenv_lang_macos.sh](https://github.com/yasuking0304/SetEnv-Lang-MacOS/blob/main/setenv_lang_macos.sh)」を実行してください。<br>
 実行は一回だけでOKです。実行しない場合、メニューが日本語化されません。
-
-※ For the MacOS version, please execute the included "setenv_lang_macos.sh" after installation. You only need to run it once.
 
 ***
 This site is only available in Japanese.
