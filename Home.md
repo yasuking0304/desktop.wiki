@@ -17,7 +17,7 @@ https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHu
 ***
 This site is only available in Japanese.
 
-2026年1月8日より、パッケージ配布はGoogle DriveやMicrosft Onrdriveの運用をやめて、Githubのリリースパッケージで行うように修正しました。
+2026年1月8日より、パッケージ配布は Github リリースパッケージで行うように修正しました。
 
 3.5.4よりWindows版で260文字以上の対応と、アジア圏対策として文字エスケープの無効オプションが設定に追加されました。
 
