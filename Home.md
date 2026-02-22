@@ -5,14 +5,14 @@
 
 Install Packages is here.
 
-Windows is 3.5.4(Latest 2025/11/8)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHubDesktopSetup-x64.exe
+Windows is 3.5.5(Latest 2026/2/22)<br>
+https://github.com/yasuking0304/desktop/releases/download/original-3.5.5/GitHubDesktopSetup-x64.exe
 
-x64 Linux is 3.5.4(Latest 2025/11/16)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHub_Desktopx86_64.AppImage
+x64 Linux is 3.5.5(Latest 2026/2/22)<br>
+https://github.com/yasuking0304/desktop/releases/download/original-3.5.5/GitHubDesktop-linux-x86_64-3.5.5.AppImage
 
-Intel Mac is 3.5.4(Latest 2025/11/8)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.5.4.2/GitHub.Desktop-x64.zip
+Intel Mac is 3.5.5(Latest 2026/2/22)<br>
+https://github.com/yasuking0304/desktop/releases/download/original-3.5.5/GitHub.Desktop-x64.zip
 
 ※ For the MacOS version, please execute the included "setenv_lang_macos.sh" after installation. You only need to run it once.
 
