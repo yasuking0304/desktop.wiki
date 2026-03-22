@@ -7,7 +7,7 @@ Beta Packages is here.
 
 Version 3.5.7
 
-Internationalization of Copilot assistant for commit titles and comments
+Internationalization of Copilot assistant for commit titles and comments.
 | Language | Supported(beta)
 |---|:--:|
 | Deutsch | ◯
