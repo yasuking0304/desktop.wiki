@@ -22,7 +22,7 @@ Internationalization of Copilot assistant for commit titles and comments,
 | Nederlands | ◯
 | português brasileiro | ◯
 | português | ◯
-| русском язык | ◯
+| русском | ◯
 | 台灣語 | ◯
 | 中文 | ◯
 
