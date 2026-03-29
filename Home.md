@@ -7,7 +7,8 @@ Beta Packages is here.
 
 Version 3.5.7 beta2
 
-Internationalization of Copilot assistant for commit titles and comments.
+Internationalization of Copilot assistant for commit titles and comments
+ and Output Format the commit message according to Conventional Commits specification.
 | Language | Supported(beta)
 |---|:--:|
 | Deutsch | ◯
@@ -25,13 +26,13 @@ Internationalization of Copilot assistant for commit titles and comments.
 | 中文 | ◯
 
 
-Windows is 3.5.7 beta2(Latest 2026/3/22)<br>
+Windows is 3.5.7 beta2(Latest 2026/3/29)<br>
 https://github.com/yasuking0304/desktop/releases/download/original-3.5.7beta2.1/GitHubDesktopSetup-x64.exe
 
-x64 Linux is 3.5.7 beta2(Latest 2026/3/22)<br>
+x64 Linux is 3.5.7 beta2(Latest 2026/3/29)<br>
 https://github.com/yasuking0304/desktop/releases/download/original-3.5.7beta2.1/GitHubDesktop-linux-x86_64-3.5.7-beta2.AppImage
 
-Intel Mac is 3.5.7 beta2(Latest 2026/3/22)<br>
+Intel Mac is 3.5.7 beta2(Latest 2026/3/29)<br>
 https://github.com/yasuking0304/desktop/releases/download/original-3.5.7beta2.1/GitHub.Desktop-x64.zip
 
 
