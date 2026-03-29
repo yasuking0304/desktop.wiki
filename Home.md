@@ -26,13 +26,13 @@ Internationalization of Copilot assistant for commit titles and comments.
 
 
 Windows is 3.5.7 beta2(Latest 2026/3/22)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.5.7beta2/GitHubDesktopSetup-x64.exe
+https://github.com/yasuking0304/desktop/releases/download/original-3.5.7beta2.1/GitHubDesktopSetup-x64.exe
 
 x64 Linux is 3.5.7 beta2(Latest 2026/3/22)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.5.7beta2/GitHubDesktop-linux-x86_64-3.5.7-beta2.AppImage
+https://github.com/yasuking0304/desktop/releases/download/original-3.5.7beta2.1/GitHubDesktop-linux-x86_64-3.5.7-beta2.AppImage
 
 Intel Mac is 3.5.7 beta2(Latest 2026/3/22)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.5.7beta2/GitHub.Desktop-x64.zip
+https://github.com/yasuking0304/desktop/releases/download/original-3.5.7beta2.1/GitHub.Desktop-x64.zip
 
 
 ---
