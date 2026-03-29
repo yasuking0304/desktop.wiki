@@ -7,8 +7,9 @@ Beta Packages is here.
 
 Version 3.5.7 beta2
 
-Internationalization of Copilot assistant for commit titles and comments
- and Output Format the commit message according to Conventional Commits specification.
+Internationalization of Copilot assistant for commit titles and comments,  
+ and Support Output the commit message according to Conventional Commits format.
+
 | Language | Supported(beta)
 |---|:--:|
 | Deutsch | ◯
