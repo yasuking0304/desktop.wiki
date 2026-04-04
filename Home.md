@@ -3,6 +3,8 @@
 - 这里我们提供了多语言平台版本的非官方二进制分发版。目前支持的语言有英语、日语、简体中文、繫体中文、韩语。
 - 여기에서는 비공식 멀티 랭귀지 플랫폼 버전의 바이너리 배포를 실시하고 있습니다. 현재의 대응 언어는 영어, 일본어, 간체 중국어, 번체 중국어, 한국어.
 
+Fix translation for Simplified Chinese. Special thanks [MrXiaoM](https://github.com/MrXiaoM).
+
 Install Packages is here.
 
 Windows is 3.5.7(Latest 2026/4/4)<br>
@@ -22,7 +24,8 @@ https://github.com/yasuking0304/desktop/releases/download/original-3.5.7/GitHub.
 ***
 This site is only available in Japanese.
 
-3.5.7よりコミットのCopilot使用時の多言語対応とConventional Commits形式出力の設定が追加されました。
+3.5.7よりコミットのCopilot使用時の多言語対応とConventional Commits形式出力の設定が追加されました。<br>
+Fix translation for Simplified Chinese. Special thanks [MrXiaoM](https://github.com/MrXiaoM).
 
 2026年1月8日より、パッケージ配布は Github リリースパッケージで行うように修正しました。
 
