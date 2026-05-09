@@ -36,6 +36,13 @@ VS Codeの拡張機能のおすすめは以下の通り
 - ESLint
 - Sort lines
 
+### Visual Studioのインストール(Windows)
+MSストアからVisual Studio 2017以降をインストールする。Communityバージョンで構わない。
+C++をインストールに含めること。
+
+### XCodeのインストール(Mac)
+Appleストアからxcodeを選択してインストールする
+
 ### Yarnのインストール
 npmからのインストールが簡単だと思う
 ```
@@ -49,6 +56,7 @@ xcrun: error: invalid active developer path (/Library/Developer/CommandLineTools
 ```
 xcode-select --install
 ```
+
 ### dpkgのインストール(Arch Linux系で、LinuxのAppImageパッケージを作成したい場合)
 debian系か Ubuntu系であれば、おそらく初めから dpkg は入っていると思うが、Arch系 Linuxの場合、Octopi や pacman を使って dpkgをインストールしておく
 
