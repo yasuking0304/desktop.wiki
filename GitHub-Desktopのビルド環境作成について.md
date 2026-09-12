@@ -7,14 +7,14 @@ This site is only available in Japanese.
 Windows 10(22H2)以降 64bitのみ 最低RAM 8GB以上
 
 #### MacOS版 
-MacOS Gig Sur以降 最低RAM 8GB以上
+MacOS Sonoma(14)以降 最低RAM 8GB以上
 
 #### Linux版 
 Arch Linuxとその派生、Debianとその派生、Ubuntu22以降 64bitのみ 最低RAM 8GB以上
 
 ### node.jsのインストール
 ※注意
-2025年5月現在、node.jsの最新版はバージョン24、LTSは22.15で、GiHub Desktop 開発環境は3.4.20 beta1 からバージョン22.14までが対象になった。
+2025年5月現在、node.jsの最新版はバージョン24、LTSは24.21で、GiHub Desktop 開発環境は3.5.5 からバージョン22.23までが対象になった。
 
 このため、node.jsを最低でもバージョン22.14にアップグレードが必要となる。
 
@@ -22,7 +22,7 @@ Arch Linuxとその派生、Debianとその派生、Ubuntu22以降 64bitのみ �
 ```
 sudo npm install -g n
 n ls-remote
-sudo n 22.14.0
+sudo n 22.23.1
 ```
 Windowsでは n が使えないので、公式ページからLTS版をダウンロードするか、下記ページを開き、x64 msiインストーラを選択してダウンロードして、実行
 
