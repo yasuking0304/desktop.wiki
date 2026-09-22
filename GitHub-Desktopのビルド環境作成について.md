@@ -46,11 +46,6 @@ Appleストアからxcodeを選択してインストールする
 MacOSのバージョンが低い場合、Apple開発者ページのdownloadから、任意のxcodeのバージョンを選択。
 https://developer.apple.com
 
-Xcode Command Line Tools も必要なのでインストールする。
-```
-xcode-select --install
-```
-
 ### Yarnのインストール
 npmからのインストールが簡単だと思う
 ```
