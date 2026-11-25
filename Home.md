@@ -7,14 +7,14 @@ Fix translation for Simplified Chinese. Special thanks [MrXiaoM](https://github.
 
 Install Packages is here.
 
-Windows is 3.6.10(Latest 2026/11/11)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.6.10-2/GitHubDesktopSetup-x64.exe
+Windows is 3.7.0(Latest 2026/11/25)<br>
+https://github.com/yasuking0304/desktop/releases/download/original-3.7.0/GitHubDesktopSetup-x64.exe
 
-x64 Linux is 3.6.10(Latest 2026/11/11)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.6.10-2/GitHubDesktop-linux-x86_64-3.6.10.AppImage
+x64 Linux is 3.7.0(Latest 2026/11/25)<br>
+https://github.com/yasuking0304/desktop/releases/download/original-3.7.0/GitHubDesktop-linux-x86_64-3.7.0.AppImage
 
-Intel Mac is 3.6.5(Latest 2026/9/12)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.6.5/GitHub.Desktop-x64.zip
+Intel Mac is 3.7.0(Latest 2026/11/25)<br>
+https://github.com/yasuking0304/desktop/releases/download/original-3.7.0/GitHub.Desktop-x64.zip
 
 ※ For the MacOS version, please execute the included "setenv_lang_macos.sh" after installation. You only need to run it once.
 
