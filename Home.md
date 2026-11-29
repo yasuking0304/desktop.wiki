@@ -13,6 +13,10 @@ https://github.com/yasuking0304/desktop/releases/download/original-3.7.0/GitHubD
 x64 Linux is 3.7.0(Latest 2026/11/25)<br>
 https://github.com/yasuking0304/desktop/releases/download/original-3.7.0/GitHubDesktop-linux-x86_64-3.7.0.AppImage
 
+※The Linux version is distributed as an AppImage, but because it needs to be registered with MIME types, please install it using AppImageLauncher or Gear Lever. If you run it on its own, you won’t be able to return to GitHub Desktop after signing in.
+
+※Linux版は、AppImageで配布はしていますが、MIMEへの登録が必要な関係上、AppImageLauncherか、Gear Leverを使用してインストールしてください。単独実行ではサインイン後にGitHub Desktopに戻ってくることができません。
+
 Intel Mac is 3.7.0(Latest 2026/11/25)<br>
 https://github.com/yasuking0304/desktop/releases/download/original-3.7.0/GitHub.Desktop-x64.zip
 
