@@ -1,17 +1,22 @@
 - This is an unofficial binary distribution of a multi-language platform version. Currently supported languages ​​are English, Japanese, Simplified Chinese, Traditional Chinese and Korean.
+
+※Sorry, but my home Mac is broken, so it's going to be hard to provide the binaries for a while.
+
 - ここでは非公式マルチランゲージプラットホーム バージョンのバイナリー配布を行っています。現在の対応言語は英語、日本語、簡体字、繫体字、ハングルです。
 - 这里我们提供了多语言平台版本的非官方二进制分发版。目前支持的语言有英语、日语、简体中文、繫体中文、韩语。
 - 여기에서는 비공식 멀티 랭귀지 플랫폼 버전의 바이너리 배포를 실시하고 있습니다. 현재의 대응 언어는 영어, 일본어, 간체 중국어, 번체 중국어, 한국어.
+
+※申し訳ありませんが、自宅のMac故障のため、しばらくバイナリ提供は難しい状況です。
 
 Fix translation for Simplified Chinese. Special thanks [MrXiaoM](https://github.com/MrXiaoM).
 
 Install Packages is here.
 
-Windows is 3.7.0(Latest 2026/11/25)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.7.0/GitHubDesktopSetup-x64.exe
+Windows is 3.7.2(Latest 2026/12/07)<br>
+https://github.com/yasuking0304/desktop/releases/download/original-3.7.2/GitHubDesktopSetup-x64.exe
 
-x64 Linux is 3.7.0(Latest 2026/11/25)<br>
-https://github.com/yasuking0304/desktop/releases/download/original-3.7.0/GitHubDesktop-linux-x86_64-3.7.0.AppImage
+x64 Linux is 3.7.2(Latest 2026/12/07)<br>
+https://github.com/yasuking0304/desktop/releases/download/original-3.7.2/GitHubDesktop-linux-x86_64-3.7.2.AppImage
 
 ※The Linux version is distributed as an AppImage, but because it needs to be registered with MIME types, please install it using AppImageLauncher or Gear Lever. If you run it on its own, you won’t be able to return to GitHub Desktop after signing in.
 
