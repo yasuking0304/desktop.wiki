@@ -37,7 +37,7 @@ https://github.com/yasuking0304/desktop/releases/download/original-3.7.0/GitHub.
 ***
 This site is only available in Japanese.
 
-3.7.0より、MacおよびLinuxでMacのようにボタンを配置している場合、ダイアログメッセージをMacのように表示するテスト中です。Linuxでは gnomeのツールである、gsettings が導入されていることが前提です。現在 CuteFish と　Garuda Linux Drag0nized で確認済みです。
+3.7.0より、MacおよびLinuxでMacのようにボタンを配置している場合、ダイアログメッセージをMacのように表示するテスト中です。Linuxでは gnomeのツールである、gsettings が導入されていることが前提です。現在 CuteFish と Garuda Linux Drag0nized で確認済みです。
 
 3.5.7よりコミットのCopilot使用時の多言語対応とConventional Commits形式出力の設定が追加されました。<br>
 Fix translation for Simplified Chinese. Special thanks [MrXiaoM](https://github.com/MrXiaoM).
