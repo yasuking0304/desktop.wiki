@@ -24,7 +24,7 @@ https://github.com/yasuking0304/desktop/releases/download/original-3.7.2/GitHubD
 
 ※The Linux version hasn’t updated Electron from the outdated 37.10.3. This is a makeshift solution to get the feature that displays the menu at the top like on macOS working in KDE.
 
-※Linux版は、electronのバージョンを期限切れの 37.10.3 からアップデートしていません。これは KDE でMac OSのようにメニューを上部に表示する機能が動作させるための苦肉の策です。
+※Linux版は、electronのバージョンを期限切れの 37.10.3 からアップデートしていません。これは KDE でMac OSのようにメニューを上部に表示する機能を動作させるためバージョンがver.37止まりのための苦肉の策です。
 
 Intel Mac is 3.7.0(Latest 2026/11/25)<br>
 https://github.com/yasuking0304/desktop/releases/download/original-3.7.0/GitHub.Desktop-x64.zip
@@ -36,6 +36,8 @@ https://github.com/yasuking0304/desktop/releases/download/original-3.7.0/GitHub.
 
 ***
 This site is only available in Japanese.
+
+3.7.0より、MacおよびLinuxでMacのようにボタンを配置している場合、ダイアログメッセージをMacのように表示するテスト中です。Linuxでは gnomeのツールである、gsettings が導入されていることが前提です。現在 CuteFish と　Garuda Linux Drag0nized で確認済みです。
 
 3.5.7よりコミットのCopilot使用時の多言語対応とConventional Commits形式出力の設定が追加されました。<br>
 Fix translation for Simplified Chinese. Special thanks [MrXiaoM](https://github.com/MrXiaoM).
