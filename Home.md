@@ -22,6 +22,10 @@ https://github.com/yasuking0304/desktop/releases/download/original-3.7.2/GitHubD
 
 ※Linux版は、AppImageで配布はしていますが、MIMEへの登録が必要な関係上、AppImageLauncherか、Gear Leverを使用してインストールしてください。単独実行ではサインイン後にGitHub Desktopに戻ってくることができません。
 
+※The Linux version hasn’t updated Electron from the outdated 37.10.3. This is a makeshift solution to get the feature that displays the menu at the top like on macOS working in KDE.
+
+※Linux版は、electronのバージョンを期限切れの 37.10.3 からアップデートしていません。これは KDE でMac OSのようにメニューを上部に表示する機能が動作させるための苦肉の策です。
+
 Intel Mac is 3.7.0(Latest 2026/11/25)<br>
 https://github.com/yasuking0304/desktop/releases/download/original-3.7.0/GitHub.Desktop-x64.zip
 
